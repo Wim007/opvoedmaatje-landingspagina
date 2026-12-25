@@ -109,7 +109,7 @@ choose("grenzen");
 // Herkomst van campagne-aanmeldingen; alleen bekende kanalen doorgeven.
 const campaignSource = new URLSearchParams(window.location.search).get("source");
 if (["facebook", "instagram", "linkedin", "tiktok"].includes(campaignSource)) {
-  document.querySelectorAll('a[href="https://opvoedmaatje-productie-live-versie.up.railway.app/testouders"]').forEach(link => {
+  document.querySelectorAll('a[href="https://app.opvoedmaatje.nl/testouders"]').forEach(link => {
     link.href += "?source=" + encodeURIComponent(campaignSource);
   });
 }
